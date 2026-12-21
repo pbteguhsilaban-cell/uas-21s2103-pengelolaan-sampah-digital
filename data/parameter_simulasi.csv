@@ -1,0 +1,40 @@
+kelompok,parameter,nilai,satuan,label,catatan
+STP,Bobot_C1_Ukuran_Pertumbuhan,0.25,rasio,ASM,Total bobot 5 kriteria = 100%
+STP,Bobot_C2_Kesiapan_Digital,0.20,rasio,ASM,Total bobot 5 kriteria = 100%
+STP,Bobot_C3_Urgensi_Pilah,0.20,rasio,ASM,Total bobot 5 kriteria = 100%
+STP,Bobot_C4_Kesiapan_Bayar_WTP,0.20,rasio,ASM,Total bobot 5 kriteria = 100%
+STP,Bobot_C5_Kepadatan_Rute,0.15,rasio,ASM,Total bobot 5 kriteria = 100%
+STP,Skor_Segmen1_RT_Muda_Perkotaan,4.25,skala_1_5,ASM,Target prioritas terverifikasi Python
+STP,Skor_Segmen2_Keluarga_Mapan,3.75,skala_1_5,ASM,Cadangan ekspansi terverifikasi Python
+STP,Skor_Segmen3_Mahasiswa_Kos,3.35,skala_1_5,ASM,Sekunder freemium terverifikasi Python
+UE_Konservatif,ARPU,18000,Rp_per_bln,SIM,Baseline PPTX Slide 17
+UE_Konservatif,Biaya_Variabel,12000,Rp_per_bln,SIM,Baseline PPTX Slide 17
+UE_Konservatif,Margin_Kontribusi,6000,Rp_per_bln,SIM,ARPU minus BV
+UE_Konservatif,CAC,35000,Rp_per_akun,SIM,Baseline PPTX Slide 17
+UE_Konservatif,Churn_Bulanan,0.10,rasio,SIM,Lifetime 10.00 bln
+UE_Konservatif,CLV,60000,Rp,SIM,Margin * Lifetime
+UE_Konservatif,CLV_CAC_Ratio,1.71,rasio,SIM,Payback 5.83 bln
+UE_Konservatif,BEP_Churn_1x,0.1714,rasio,SIM,Retensi min 82.86%
+UE_Konservatif,Target_Churn_3x,0.0571,rasio,SIM,Retensi min 94.29%
+UE_Dasar,ARPU,22000,Rp_per_bln,SIM,Baseline PPTX Slide 17
+UE_Dasar,Biaya_Variabel,13000,Rp_per_bln,SIM,Baseline PPTX Slide 17
+UE_Dasar,Margin_Kontribusi,9000,Rp_per_bln,SIM,ARPU minus BV
+UE_Dasar,CAC,30000,Rp_per_akun,SIM,Baseline PPTX Slide 17
+UE_Dasar,Churn_Bulanan,0.07,rasio,SIM,Lifetime 14.29 bln
+UE_Dasar,CLV,128571,Rp,SIM,Margin * Lifetime
+UE_Dasar,CLV_CAC_Ratio,4.29,rasio,SIM,Payback 3.33 bln
+UE_Dasar,BEP_Churn_1x,0.3000,rasio,SIM,Retensi min 70.00%
+UE_Dasar,Target_Churn_3x,0.1000,rasio,SIM,Retensi min 90.00%
+Kapasitas,Basis_Kapasitas_Tetap,5000,order_per_bln,SIM,Satu penyebut tetap di seluruh skenario
+Kapasitas,Frekuensi_Jemput_Dasar,2,order_per_akun_bln,SIM,Baseline PPTX Slide 21
+Kapasitas,Tingkat_Tiket_Bantuan,0.08,rasio_order,SIM,Baseline PPTX Slide 21
+Kapasitas,Kapasitas_Helpdesk,400,tiket_per_bln,SIM,Asumsi agen pilot
+Kapasitas,Rendah_Akun,500,akun,SIM,1000 order; utilisasi 20.0% (koreksi dari ~25%); 80 tiket
+Kapasitas,Dasar_Akun,1500,akun,SIM,3000 order; utilisasi 60.0%; 240 tiket
+Kapasitas,Tinggi_Akun,3500,akun,SIM,7000 order; utilisasi 140.0% bottleneck; 560 tiket
+AB_Test,Varian_A_Impressions,5000,tayangan,SIM,Kontrol edukatif umum
+AB_Test,Varian_A_Clicks,150,klik,SIM,CTR 3.00%
+AB_Test,Varian_A_Signups,36,akun,SIM,Click-to-Signup 24.00%
+AB_Test,Varian_B_Impressions,5000,tayangan,SIM,Uji praktis dan terjadwal
+AB_Test,Varian_B_Clicks,200,klik,SIM,CTR 4.00% (z=2.721; p=0.0065)
+AB_Test,Varian_B_Signups,54,akun,SIM,Click-to-Signup 27.00% (z=0.635; p=0.5251)
